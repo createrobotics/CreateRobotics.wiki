@@ -17,7 +17,7 @@ What you can do now is add math to number parameters:
 ```
 robot.testCommand2(5, 2 + 2 * 3, minecraft:diamond_block);
 ```
-And what is `2 + 2 * 3`? Yes, `8`!<br>The math system follows basic algebraic rules (parentheses/brackets before multiplication/division before addition/subtraction)
+And what is `2 + 2 * 3`? Yes, `8`!<br>The math system follows basic algebraic rules (parentheses before multiplication/division before addition/subtraction)
 
 Wasn't too hard, right?
 ### Supported math equations
@@ -35,7 +35,7 @@ Wasn't too hard, right?
 
 > Sine, Cosine and Tangent: `sin(3)`, `cos(3)` and `tan(3)`
 
-> And of course parentheses/brackets/however you call them: `(1 + 3) * 5` `= 20 and not 16`
+> And of course parentheses: `(1 + 3) * 5` `= 20 and not 16`
 
 These are all basics you should know! Let's get to something harder.
 ## Variables
