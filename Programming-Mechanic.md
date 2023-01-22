@@ -1,6 +1,6 @@
-# The Robot Programming Mechanic
+# Basics
 Here at Create Robotics you can program you robots with our own script language.<br>Here you can find all commands properly documented and a lot more!
-## Basics
+
 To program a robot, let's say a Code Drone you first need a Code Editor Block.Right click it with a Program Item to get started!
 
 Now we can start to code. Let's say we have a command called `testCommand` that takes one argument from type ... let's make it simple: number.
@@ -32,8 +32,31 @@ Wasn't too hard, right?
 
 These are all basics you should know! Let's get to something harder.
 ## Variables
-WIP
+Our script language also supports variables!
+
+Let's say you have a variable called `myVar`. This is how you can you use that variable in your code:
+```
+robot.testCommand(${myVar} + 8);
+```
+For a list of all predefined variables look 
 ## Defining own variables
-WIP
+There are three types of variables: `internal`, `private` and `public`.<br>Note that when there are `default`, `private` and `public` variable with the same name it will first try to get the `internal`, if it doesn't exist the `private` and if that also doesn't exist the `public`.
+* `internal` variables are default variables you *can't* edit or overwrite.
+* `private` variables are variables private to only the robot executing it.
+* `public` variables are shared between all robots. Editing one affects all robots using it.
+
+So how do you define your own variable?
+```
+private myVar = 8;
+```
+That's it! But let's say you want to add `3` to `myVar`. How would you do that?
+```
+private myVar = ${myVar} + 3;
+```
 ## Commands
 WIP
+# Defaults
+The mod has some default (predefined) commands, variables etc.<br>Find all of them here:
+## Default Commands
+WIP
+## Default Variables
