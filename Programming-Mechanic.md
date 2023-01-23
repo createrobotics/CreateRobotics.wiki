@@ -78,30 +78,38 @@ There aren't really "arguent types" in our script language. Everything here is j
 > `item`: A text representing the registry value of a minecraft item like `minecraft:diamond` or `robotics:tin_ore`
 ## Default Commands
 ### robot.goTo
-Description:<br>
+**Description:**<br>
 > Makes the robot pathfind to the given coordinates
 
-Parameters:
+**Parameters:**
 > * `number` the x Position to go to<br>
 > * `number` the y Position to go to<br>
 > * `number` the z Position to go to<br>
 ### robot.getItems
-Description:<br>
+**Description:**<br>
 > Makes the robot get items from the container at the given coordinates.<br>The robot needs to be in a 4 block radius of the container to be able to access it.
 
-Parameters:
+**Parameters:**
 > * `number` the x Position of the container<br>
 > * `number` the y Position of the container<br>
 > * `number` the z Position of the container<br>
 > * `optional[item]` the item to take out of the container
 ### robot.pushItems
-Description:<br>
+**Description:**<br>
 > Makes the robot push items into the container at the given coordinates.<br>The robot needs to be in a 4 block radius of the container to be able to access it.
 
-Parameters:
+**Parameters:**
 > * `number` the x Position of the container<br>
 > * `number` the y Position of the container<br>
 > * `number` the z Position of the container<br>
 > * `optional[item]` the item to put into container
 ## Default Variables
-*WIP*
+### xPos
+**Description:**<br>
+> Returns the x position of the robot as `number`
+### yPos
+**Description:**<br>
+> Returns the y position of the robot as `number`
+### zPos
+**Description:**<br>
+> Returns the z position of the robot as `number`
