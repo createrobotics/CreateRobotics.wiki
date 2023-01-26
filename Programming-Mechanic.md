@@ -45,7 +45,6 @@ Let's say you have a variable called `myVar`. This is how you can you use that v
 ```
 robot.testCommand(${myVar} + 8);
 ```
-For a list of all predefined variables look 
 ## Defining own variables
 There are three types of variables: `internal`, `private` and `public`.<br>Note that when there are `default`, `private` and `public` variable with the same name it will first try to get the `internal`, if it doesn't exist the `private` and if that also doesn't exist the `public`.
 > `internal` variables are default variables you *can't* edit or overwrite.
