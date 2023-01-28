@@ -75,6 +75,8 @@ There aren't really "arguent types" in our script language. Everything here is j
 > `number`: A floating-point number with max 15 digits after the `.`, equivalent to the data-type `double` used in many programming languages.
 
 > `item`: A text representing the registry value of a minecraft item like `minecraft:diamond` or `robotics:tin_ore`
+
+> `direction`: A text representing a direction. Can be `Direction.UP`, `Direction.DOWN` and all compass directions like `Direction.NORTH`. Equivalent to an `enum` used in many programming languages.
 ## Default Commands
 ### robot.goTo
 **Description:**<br>
@@ -101,7 +103,33 @@ There aren't really "arguent types" in our script language. Everything here is j
 > * `number` the x Position of the container<br>
 > * `number` the y Position of the container<br>
 > * `number` the z Position of the container<br>
-> * `optional[item]` the item to put into container
+> * `optional[item]` the item to put into the container
+### robot.wait
+**Description:**<br>
+> Makes the robot wait for a specific amount of time
+
+**Parameters:**
+> * `number` the time to wait in milliseconds
+### robot.punch
+**Description:**<br>
+> Makes the robot punch on the block or entity at the specific coordinates.<br>The robot needs to be in a 4 block radius of the position to be able to punch it.
+
+**Parameters:**
+> * `number` the x Position of the position to punch<br>
+> * `number` the y Position of the position to punch<br>
+> * `number` the z Position of the position to punch<br>
+> * `optional[direction]` the direction to punch to<br>
+> * `optional[item]` the item to punch with
+### robot.use
+**Description:**<br>
+> Makes the robot right click on the block or entity at the specific coordinates.<br>The robot needs to be in a 4 block radius of the position to be able to right click it.
+
+**Parameters:**
+> * `number` the x Position of the position to right click<br>
+> * `number` the y Position of the position to right click<br>
+> * `number` the z Position of the position to right click<br>
+> * `optional[direction]` the direction to right click to<br>
+> * `optional[item]` the item to right click with
 ## Default Variables
 ### xPos
 **Description:**<br>
