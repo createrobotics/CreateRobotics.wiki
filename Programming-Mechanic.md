@@ -83,46 +83,46 @@ There aren't really "arguent types" in our script language. Everything here is j
 > Makes the robot pathfind to the given coordinates
 
 **Parameters:**
-> * `number` the x Position to go to<br>
-> * `number` the y Position to go to<br>
-> * `number` the z Position to go to<br>
+> * `number` the x Position to go to
+> * `number` the y Position to go to
+> * `number` the z Position to go to
 ### robot.getItems
 **Description:**<br>
 > Makes the robot get items from the container at the given coordinates.<br>The robot needs to be in a 4 block radius of the container to be able to access it.
 
 **Parameters:**
-> * `number` the x Position of the container<br>
-> * `number` the y Position of the container<br>
-> * `number` the z Position of the container<br>
+> * `number` the x Position of the container
+> * `number` the y Position of the container
+> * `number` the z Position of the container
 > * `optional[item]` the item to take out of the container
 ### robot.pushItems
 **Description:**<br>
 > Makes the robot push items into the container at the given coordinates.<br>The robot needs to be in a 4 block radius of the container to be able to access it.
 
 **Parameters:**
-> * `number` the x Position of the container<br>
-> * `number` the y Position of the container<br>
-> * `number` the z Position of the container<br>
+> * `number` the x Position of the container
+> * `number` the y Position of the container
+> * `number` the z Position of the container
 > * `optional[item]` the item to put into the container
 ### robot.punch
 **Description:**<br>
 > Makes the robot punch on the block or entity at the specific coordinates.<br>The robot needs to be in a 4 block radius of the position to be able to punch it.
 
 **Parameters:**
-> * `number` the x Position of the position to punch<br>
-> * `number` the y Position of the position to punch<br>
-> * `number` the z Position of the position to punch<br>
-> * `optional[direction]` the direction to punch to<br>
+> * `number` the x Position of the position to punch
+> * `number` the y Position of the position to punch
+> * `number` the z Position of the position to punch
+> * `optional[direction]` the direction to punch to
 > * `optional[item]` the item to punch with
 ### robot.use
 **Description:**<br>
 > Makes the robot right click on the block or entity at the specific coordinates.<br>The robot needs to be in a 4 block radius of the position to be able to right click it.
 
 **Parameters:**
-> * `number` the x Position of the position to right click<br>
-> * `number` the y Position of the position to right click<br>
-> * `number` the z Position of the position to right click<br>
-> * `optional[direction]` the direction to right click to<br>
+> * `number` the x Position of the position to right click
+> * `number` the y Position of the position to right click
+> * `number` the z Position of the position to right click
+> * `optional[direction]` the direction to right click to
 > * `optional[item]` the item to right click with
 ### robot.wait
 **Description:**<br>
@@ -136,7 +136,7 @@ There aren't really "arguent types" in our script language. Everything here is j
 
 **Parameters:**
 > * `item` the first frequency of the redstone link signal
-> * `item` the second frequency of the redstone link signal
+> * `optional[item]` the second frequency of the redstone link signal
 ## Default Variables
 ### xPos
 **Description:**<br>
