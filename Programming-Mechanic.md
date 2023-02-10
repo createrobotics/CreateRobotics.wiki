@@ -104,12 +104,6 @@ There aren't really "arguent types" in our script language. Everything here is j
 > * `number` the y Position of the container<br>
 > * `number` the z Position of the container<br>
 > * `optional[item]` the item to put into the container
-### robot.wait
-**Description:**<br>
-> Makes the robot wait for a specific amount of time
-
-**Parameters:**
-> * `number` the time to wait in milliseconds
 ### robot.punch
 **Description:**<br>
 > Makes the robot punch on the block or entity at the specific coordinates.<br>The robot needs to be in a 4 block radius of the position to be able to punch it.
@@ -130,6 +124,19 @@ There aren't really "arguent types" in our script language. Everything here is j
 > * `number` the z Position of the position to right click<br>
 > * `optional[direction]` the direction to right click to<br>
 > * `optional[item]` the item to right click with
+### robot.wait
+**Description:**<br>
+> Makes the robot wait for a specific amount of time
+
+**Parameters:**
+> * `number` the time to wait in milliseconds
+### robot.waitForRedstoneLink
+**Description:**<br>
+> Makes the robot wait until it gets a redstone link signal
+
+**Parameters:**
+> * `item` the first frequency of the redstone link signal
+> * `item` the second frequency of the redstone link signal
 ## Default Variables
 ### xPos
 **Description:**<br>
