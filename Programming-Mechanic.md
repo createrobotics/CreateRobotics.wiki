@@ -21,19 +21,19 @@ And what is `2 + 2 * 3`? Yes, `8`!<br>The math system follows basic algebraic ru
 
 Wasn't too hard, right?
 ### Supported math equations
-> Addition: `3 + 3`
+> Addition: `9 + 9`
 
-> Subtraction: `3 - 3`
+> Subtraction: `9 - 9`
 
-> Multiplication: `3 * 3`
+> Multiplication: `9 * 9`
 
-> Division: `3 / 3`
+> Division: `9 / 9`
 
-> Power: `3 ^ 3`
+> Power: `9 ^ 9`
 
-> Square root: `sqrt(5)`
+> Square root: `sqrt(9)`
 
-> Sine, Cosine and Tangent: `sin(3)`, `cos(3)` and `tan(3)`
+> Sine, Cosine and Tangent: `sin(9)`, `cos(9)` and `tan(9)`
 
 > And of course parentheses: `(1 + 3) * 5` `= 20 and not 16`
 
