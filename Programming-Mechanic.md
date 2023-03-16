@@ -1,7 +1,7 @@
 # Basics
 Here at Create Robotics you can program you robots with our own script language.<br>Here you can find all commands properly documented and a lot more!
 
-To program a robot, let's say a Code Drone you first need a Code Editor Block.Right click it with a Program Item to get started!
+To program a robot, let's say a Code Drone, you first need a Code Editor Block. Right click it with a Program Item to get started!
 
 Now we can start to code. Let's say we have a command called `testCommand` that takes one parameter from type ... let's make it simple: number.
 ```
