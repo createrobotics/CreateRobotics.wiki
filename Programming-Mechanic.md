@@ -198,15 +198,19 @@ robot.goTo(${chestPosTwo});
 robot.pushItems(${chestPosTwo});
 ```
 
-If we want to be *extra fancy* we can document our code with `/* Comments */`:
+If we want to be *extra fancy* we can document our code with `/* Comments */`. We can also (optionally) let the robot wait a bit:
 ```
 /* We first define the chestPos variables */
 private chestPosOne = 16, 59, -89;
 private chestPosTwo = 20, 60, -72;
+private waitTime = 100; /* optional */
 
 /* Then we let the robot go to the first chest and take items out */
 robot.goTo(${chestPosOne});
 robot.getItems(${chestPosOne}); /* We have no last argument because we want the robot to take everything */
+
+/* Then we can optionally wait some time */
+robot.wait(waitTime);
 
 /* Then we let the robot go to the second chest and put all items it has in */
 robot.goTo(${chestPosTwo});
