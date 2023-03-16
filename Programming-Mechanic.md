@@ -1,7 +1,7 @@
 # Basics
 Here at Create Robotics you can program you robots with our own script language.<br>Here you can find all commands properly documented and a lot more!
 
-To program a robot, let's say a Code Drone, you first need a Code Editor Block. Right click it with a Program Item to get started!
+To program a robot like a Code Drone you first need a Code Editor Block. Right click it with a Program Item to get started!
 
 Now we can start to code. Let's say we have a command called `testCommand` that takes one parameter from type ... let's make it simple: number.
 ```
@@ -147,3 +147,70 @@ There aren't really "arguent types" in our script language. Everything here is j
 ### zPos
 **Description:**<br>
 > Returns the z position of the robot as `number`
+# Examples
+Here are some examples of Code to show some example usages:
+## Chest Delivery
+Let’s say you want your robot to take ores from a chest and deliver them to another chest. Here’s how you would do that:
+
+`Position Chest 1: [16, 59, -89]`<br>
+`Position Chest 2: [20, 60, -72]`
+
+The first thing we should do is save the chest positions into a variable so that we can easily modify them later.
+```
+private chestPosOne = 16, 59, -89;
+private chestPosTwo = 20, 60, -72;
+```
+Here we created two `private` variables that contain `16, 59, -89` and `20, 60, -72`.<br>They are private because only *our* robot needs to know them and not every robot in existence.
+
+Now let's tell our robot to go to the first chest and take the items.
+```
+robot.goTo(${chestPosOne});
+robot.getItems(${chestPosOne});
+```
+The command `robot.getItems` takes four parameters. The variable `chestPosOne` already has the three parameters `16, 59, -89`. Now, where's the fourth parameter?<br>As seen in the [documentation of `robot.getItems`](https://github.com/Worker20/CreateRobotics/wiki/Programming-Mechanic#robotgetitems), the fourth argument is an `optional` argument. That means that we can just leave it out. The description is `the item to take out of the container` and we don't want our robot to only take a specific item so we just leave it blank.
+
+If you want your robot to *only* take diamonds the second line would look like this:
+```
+robot.getItems(${chestPosOne}, minecraft:diamond);
+```
+
+After that we want our robot to go to the second chest and push all items into it. The code we need for this is:
+```
+robot.goTo(${chestPosTwo});
+robot.pushItems(${chestPosTwo});
+```
+The command `robot.pushItems` takes four parameters as well. The explanation why we don't use it is the same.
+
+But if you want your robot to *only* put raw tin into the chest the second line would look like this:
+```
+robot.pushItems(${chestPosTwo}, robotics:raw_tin);
+```
+
+This is the complete code:
+```
+private chestPosOne = 16, 59, -89;
+private chestPosTwo = 20, 60, -72;
+
+robot.goTo(${chestPosOne});
+robot.getItems(${chestPosOne});
+
+robot.goTo(${chestPosTwo});
+robot.pushItems(${chestPosTwo});
+```
+
+If we want to be *extra fancy* we can document our code with `/* Comments */`:
+```
+/* We first define the chestPos variables */
+private chestPosOne = 16, 59, -89;
+private chestPosTwo = 20, 60, -72;
+
+/* Then we let the robot go to the first chest and take items out */
+robot.goTo(${chestPosOne});
+robot.getItems(${chestPosOne}); /* We have no last argument because we want the robot to take everything */
+
+/* Then we let the robot go to the second chest and put all items it has in */
+robot.goTo(${chestPosTwo});
+robot.pushItems(${chestPosTwo});
+```
+That's it! You wrote a program that makes your robot transfer items from one chest to another one!
+Remember that the code will *not* loop! An easy way to make it loop is to build a Deployer at the second chest with a Wrench in hand. Right-clicking with a wrench will make the robot run the code again.
