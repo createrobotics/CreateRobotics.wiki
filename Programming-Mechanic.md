@@ -35,7 +35,7 @@ Wasn't too hard, right?
 
 > Sine, Cosine and Tangent: `sin(9)`, `cos(9)` and `tan(9)`
 
-> And of course parentheses: `(1 + 3) * 5` `= 20 and not 16`
+> And of course parentheses: `5 * (1 + 3)` `= 20 and not 16`
 
 These are all basics you should know! Let's get to something harder.
 ## Variables
