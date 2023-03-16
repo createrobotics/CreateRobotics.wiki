@@ -220,4 +220,4 @@ That's it! You wrote a program that makes your robot transfer items from one che
 Remember that the code will *not* loop! An easy way to make it loop is to build a Deployer at the second chest with a Wrench in hand. Right-clicking with a wrench will make the robot run the code again.
 # Optimized Documentation for GPT-Models
 If you're lazy you can just let GPT-Models like ChatGPT write the code for you! *Remember that this is experimental and may not always work!*<br>
-To do so explain what you want (Example: `Make a robot go to a chest ten blocks above it and get all items inside`) and paste [this block of text (https://raw.githubusercontent.com/Worker20/CreateRobotics/1.19.2/CodingDocsForGPT.txt) below it.
+To do so explain what you want (Example: `Make a robot go to a chest ten blocks above it and get all items inside`) and paste [this block of text](https://raw.githubusercontent.com/Worker20/CreateRobotics/1.19.2/CodingDocsForGPT.txt) below it.
