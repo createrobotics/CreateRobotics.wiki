@@ -210,7 +210,7 @@ robot.goTo(${chestPosOne});
 robot.getItems(${chestPosOne}); /* We have no last argument because we want the robot to take everything */
 
 /* Then we can optionally wait some time */
-robot.wait(waitTime);
+robot.wait(${waitTime});
 
 /* Then we let the robot go to the second chest and put all items it has in */
 robot.goTo(${chestPosTwo});
