@@ -1,6 +1,6 @@
 ## Variables
 ### Variable Declaration
-To declare a variable, use the `var` keyword and follow with the name.
+To declare a variable, use the `var` keyword followed by a name.
 ```js
 var myVariable;
 ```
@@ -12,5 +12,13 @@ var myBoolVariable = true;
 ```
 ### Getting and Setting Variables
 To get a variable, simply write the name of the variable.
-
-WIP...
+```js
+var myVariable = "Hello World";
+print(myVariable) // Hello World
+```
+To edit an already existing variable write the name of the variable and set it with `=` and the new value.
+```js
+var myVariable = "Hello World";
+myVariable = "Another Hello World";
+print(myVariable) // Another Hello World
+```
