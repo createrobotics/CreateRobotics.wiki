@@ -108,8 +108,8 @@ sin(#); // Performs a sine function with the number inputted.
 cos(#); // Performs a co-sine function with the number inputted.
 tan(#); // Performs a tangent function with the number inputted.
 
-floor(#); // Returns the greatest whole number that is less than the number inputted; Rounding down the number inputted.
 ceil(#); // Returns the least whole number that is greater than the number inputted; Rounding up the number inputted.
+floor(#); // Returns the greatest whole number that is less than the number inputted; Rounding down the number inputted.
 
 min(#,#); // Returns the lesser number of the two.
 max(#,#); // Returns the greater number of the two.
