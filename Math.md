@@ -112,7 +112,7 @@ print(caretEquals); //9
 
 ***
 
-### Built-in functions
+## Built-in functions
 There are many math-based built-in functions in RoboScript. Things that do not have a clear symbol to perform the operation use these built-in functions. Here is a list of them.
 
 ```js
